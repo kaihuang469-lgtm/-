@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>贪吃蛇小游戏</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>🐍 贪吃蛇</h1>
+
+    <div class="scoreboard">
+      <div class="score-item">
+        <span class="label">得分</span>
+        <span id="score">0</span>
+      </div>
+      <div class="score-item">
+        <span class="label">最高分</span>
+        <span id="high-score">0</span>
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="game" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <p id="overlay-title">准备好了吗?</p>
+        <p id="overlay-text">按 空格键 或 点击「开始」开始游戏</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="start-btn">开始游戏</button>
+      <button id="pause-btn" disabled>暂停</button>
+      <label class="speed-control">
+        速度
+        <input type="range" id="speed" min="1" max="10" value="5" />
+      </label>
+    </div>
+
+    <div class="hint">
+      <p>使用 <b>方向键</b> 或 <b>W A S D</b> 控制方向 · <b>空格</b> 暂停/继续</p>
+      <div class="dpad">
+        <button data-dir="up" class="dpad-btn dpad-up">▲</button>
+        <button data-dir="left" class="dpad-btn dpad-left">◀</button>
+        <button data-dir="down" class="dpad-btn dpad-down">▼</button>
+        <button data-dir="right" class="dpad-btn dpad-right">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="snake.js"></script>
+</body>
+</html>
